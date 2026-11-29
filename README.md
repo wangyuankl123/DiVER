@@ -1,6 +1,6 @@
 # DiVER
 
-Experimental code accompanying the manuscript **DiVER: Diversifying Expert-Centric Representations for Mixture-of-Experts**.
+Experimental code accompanying the manuscript **DiVER: An Expert-Centric Framework for Representation Diversification in Mixture-of-Experts**.
 
 This collection integrates expert-output coherence regularization into three existing training pipelines.
 
